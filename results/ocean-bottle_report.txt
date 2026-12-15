@@ -1,0 +1,6 @@
+Detection Summary:  
+Two objects were detected in the underwater area:  
+1. **Trash** with a confidence score of 72.1% (Medium) and a bounding box located at coordinates [79.8, 187.19, 395.23, 329.72].  
+2. **Jellyfish** with a confidence score of 45.1% (Low) and a bounding box located at coordinates [376.05, 307.28, 588.16, 447.98].  
+
+No marine animals were identified, and the detected objects are classified as trash. The confidence levels indicate that the trash detection is moderately certain, while the jellyfish detection is less certain.

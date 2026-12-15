@@ -1,0 +1,31 @@
+{
+    "image": "https://images.nationalgeographic.org/image/upload/t_edhub_resource_key_image/v1638892032/EducationHub/photos/ocean-bottle.jpg",
+    "total_detections": 2,
+    "detections": [
+        {
+            "object": "trash",
+            "confidence": 0.721,
+            "confidence_percentage": 72.1,
+            "confidence_level": "Medium",
+            "bounding_box": [
+                79.8,
+                187.19,
+                395.23,
+                329.72
+            ]
+        },
+        {
+            "object": "jellyfish",
+            "confidence": 0.451,
+            "confidence_percentage": 45.1,
+            "confidence_level": "Low",
+            "bounding_box": [
+                376.05,
+                307.28,
+                588.16,
+                447.98
+            ]
+        }
+    ],
+    "environmental_report": "Detection Summary:  \nTwo objects were detected in the underwater area:  \n1. **Trash** with a confidence score of 72.1% (Medium) and a bounding box located at coordinates [79.8, 187.19, 395.23, 329.72].  \n2. **Jellyfish** with a confidence score of 45.1% (Low) and a bounding box located at coordinates [376.05, 307.28, 588.16, 447.98].  \n\nNo marine animals were identified, and the detected objects are classified as trash. The confidence levels indicate that the trash detection is moderately certain, while the jellyfish detection is less certain."
+}
